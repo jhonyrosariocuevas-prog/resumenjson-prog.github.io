@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Json JavaScript Object Notation</title>
+    <style>
+    body {
+        font-family: "Inter", Arial, sans-serif;
+        background: #eef2f7;
+        margin: 0;
+        padding: 40px 20px;
+        color: #2c2c2c;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 2.3rem;
+        color: #0d6efd;
+        margin-bottom: 25px;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+        margin-top: 35px;
+        padding-bottom: 5px;
+        border-bottom: 2px solid #0d6efd;
+        width: fit-content;
+    }
+ 
+    p {
+        font-size: 1.15rem;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    ul {
+        margin-left: 20px;
+        padding-left: 5px;
+        line-height: 1.7;
+    }
+
+    li strong {
+        color: #0d6efd;
+        font-weight: 600;
+    }
+
+    pre {
+        background: #0d1117;
+        color: #e6edf3;
+        padding: 18px;
+        border-radius: 10px;
+        overflow-x: auto;
+        margin-top: 15px;
+        border: 1px solid #30363d;
+        font-size: 1rem;
+        line-height: 1.5;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+</style>
+</head>
+<body>
+    <h1>JavaScript Object Notation</h1>
+    <p>Es un formato de texto ligero usado para guardar e intercambiar datos, igual que XML, pero más simple y moderno.</p>
+    <p> Json se basa en una sintaxis que es un subconjunto de JavaScript, lo que lo hace fácil de usar con este lenguaje, aunque también es compatible con muchos otros lenguajes de programación.</p>
+    <p>JSON (JavaScript Object Notation) es un formato de intercambio de datos ampliamente utilizado debido a su simplicidad, velocidad y facilidad de lectura tanto para humanos como para máquinas. Su estructura se basa en pares de clave–valor, lo que permite representar información de manera ordenada y comprensible. A diferencia de otros formatos más pesados, como XML, JSON utiliza menos caracteres y evita etiquetas innecesarias, haciendo que los archivos sean más ligeros y eficientes. Gracias a estas características, JSON se ha convertido en el estándar de comunicación entre aplicaciones modernas, especialmente en servicios web, APIs REST, aplicaciones móviles y sistemas distribuidos. Además, su compatibilidad con la mayoría de lenguajes de programación lo convierte en una opción versátil para almacenar configuraciones, enviar respuestas de servidores y manejar datos dinámicos en aplicaciones interactivas.</p>
+    <h2>Características principales de Json:</h2>
+    <ul>
+        <li><strong>Legible para humanos:</strong> Su estructura clara facilita la lectura y escritura.</li>
+        <li><strong>Ligero:</strong> Ocupa menos espacio que otros formatos como XML.</li>
+        <li><strong>Independiente del lenguaje:</strong> Compatible con muchos lenguajes de programación.</li>
+        <li><strong>Estructura de datos sencilla:</strong> Utiliza pares clave-valor y arreglos para organizar la información.</li>
+    </ul>
+    <h2>Estructura básica de Json:</h2>
+    <pre>
+{
+    "nombre": "Juan",     S 
+    "edad": 30,
+    "casado": false,
+    "hijos": ["Ana", "Luis"],
+    "direccion": {
+        "calle": "Calle Falsa 123",
+        "ciudad": "Ciudad Ejemplo"
+    }
+}
+    </pre>
+    <h2>Uso de Json</h2>
+    <p>Json se utiliza comúnmente en aplicaciones web para enviar y recibir datos entre el cliente y el servidor. También es popular en configuraciones de aplicaciones y almacenamiento de datos.</p>
+    <p>Otra de las grandes ventajas de JSON es que su estructura está directamente inspirada en los objetos de JavaScript, lo que facilita su uso en entornos web donde este lenguaje domina tanto en el frontend como en el backend. Esta cercanía permite que los datos en JSON se puedan convertir fácilmente en objetos programables sin necesidad de procesos complejos, lo que acelera el desarrollo y reduce errores. Además, JSON se integra de manera natural con herramientas modernas como Node.js, React, Vue, Angular y numerosos frameworks de backend, permitiendo crear aplicaciones rápidas y escalables. Por su flexibilidad, JSON también se utiliza ampliamente en bases de datos NoSQL como MongoDB y Firebase, donde los datos se almacenan en estructuras muy similares. En conjunto, estas características hacen que JSON sea una pieza fundamental en la comunicación moderna entre sistemas y aplicaciones.</p>
+</body>
+</html> 
